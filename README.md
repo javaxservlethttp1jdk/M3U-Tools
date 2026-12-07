@@ -91,4 +91,15 @@ M3U Tools is released under the [Apache-2.0](LICENSE).
 
 [android-shield]: https://img.shields.io/badge/Android-8.0+-green?style=for-the-badge
 [stand-with-ukraine]: https://img.shields.io/badge/Stand_With-Ukraine-yellow?style=for-the-badge&labelColor=blue
-[stand-with-ukraine-url]: https://vshymanskyy.github.io/StandWithUkraine
+[stand-with-ukraine-url]: https://vshymanskyy.github.io/StandWithUkraine.set.Specifies.ourPath.files.System.setUse NIO for Path and File System Operations :
+
+
+OBTAIN INFORMATION ABOUT A PATH AND A FILE: information about a path can be obtained by using methods defined by Path.Some attributes associated with the file described by a Path(such as whether or not the file is hidden)are obtained by using methods defined by Files. The Path methods used here are getName(). getParents(), and toAbsolutePath(). Those provided by Files are isExecutable(), isHidden(), isReadable(), isWritable(), and exists(). These are summarized in Tables 22-3 and 22-4 shown earlier
+
+
+
+Caution : Methods such as isExecutes( ), isReadable( ), writable( ), and exists( ) must be used with care because the state of the file system may change after the call, in which case a program malfunction could occur.Such a situation could have security implications.
+
+
+
+
